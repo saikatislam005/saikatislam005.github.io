@@ -127,6 +127,47 @@
         padding: 75px 6%;
       }
     }
+/* Life Timeline */
+
+.timeline {
+  border-left: 2px solid #c9b99b;
+  margin: 30px 0 20px 10px;
+  padding-left: 28px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -36px;
+  top: 8px;
+  width: 13px;
+  height: 13px;
+  background: #9c8562;
+  border-radius: 50%;
+}
+
+.timeline-item span {
+  color: #9c8562;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.timeline-item h3 {
+  font-size: 21px;
+  font-weight: normal;
+  margin: 5px 0;
+}
+
+.timeline-item p {
+  color: #777;
+  font-size: 15px;
+}
+
   </style>
 </head>
 
@@ -138,6 +179,7 @@
       <a href="#about">About</a>
       <a href="#life">Life</a>
       <a href="#memories">Memories</a>
+      <a href="#timeline">Timeline</a>
     </nav>
   </header>
 
@@ -177,6 +219,32 @@
       </div>
     </div>
   </section>
+
+<section id="timeline">
+  <h2>My Life Timeline</h2>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <span>1998</span>
+      <h3>My Beginning</h3>
+      <p>I was born on 18 October 1998.</p>
+    </div>
+
+    <div class="timeline-item">
+      <span>2024</span>
+      <h3>A New Chapter</h3>
+      <p>My marriage took place on 20 September 2024.</p>
+    </div>
+
+    <div class="timeline-item">
+      <span>2026</span>
+      <h3>My Digital Archive</h3>
+      <p>I started building my personal website.</p>
+    </div>
+
+  </div>
+</section>
 
   <section id="memories">
     <h2>Memories & Family</h2>
