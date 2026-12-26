@@ -168,6 +168,77 @@
   font-size: 15px;
 }
 
+/* FAMILY TREE DESIGN */
+
+.family-intro {
+  color: #777;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+.family-tree {
+  max-width: 750px;
+  margin: 40px auto;
+  text-align: center;
+}
+
+.family-level {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.family-card {
+  background: white;
+  border: 1px solid #e5e0d6;
+  padding: 22px 25px;
+  width: 240px;
+  border-radius: 4px;
+}
+
+.family-card h3 {
+  font-size: 18px;
+  font-weight: normal;
+  margin: 8px 0;
+}
+
+.family-card p {
+  color: #777;
+  font-size: 13px;
+}
+
+.family-role {
+  color: #9c8562;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.main-person {
+  border: 2px solid #9c8562;
+  background: #f2eee6;
+}
+
+.tree-line {
+  width: 2px;
+  height: 35px;
+  background: #c9b99b;
+  margin: auto;
+}
+
+@media (max-width: 600px) {
+  .family-card {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .family-level {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
   </style>
 </head>
 
@@ -180,6 +251,7 @@
       <a href="#life">Life</a>
       <a href="#memories">Memories</a>
       <a href="#timeline">Timeline</a>
+      <a href="#family">Family</a>
     </nav>
   </header>
 
@@ -241,6 +313,80 @@
       <span>2026</span>
       <h3>My Digital Archive</h3>
       <p>I started building my personal website.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FAMILY TREE SECTION -->
+
+<section id="family">
+  <h2>My Family Tree</h2>
+
+  <p class="family-intro">
+    The people, relationships and roots
+    that are part of my life.
+  </p>
+
+  <div class="family-tree">
+
+    <!-- Grandparents -->
+    <div class="family-level">
+      <div class="family-card">
+        <span class="family-role">GRANDPARENTS</span>
+        <h3>Grandfather & Grandmother</h3>
+        <p>My family roots</p>
+      </div>
+    </div>
+
+    <div class="tree-line"></div>
+
+    <!-- Parents -->
+    <div class="family-level">
+      <div class="family-card">
+        <span class="family-role">PARENTS</span>
+        <h3>Father & Mother</h3>
+        <p>My parents</p>
+      </div>
+    </div>
+
+    <div class="tree-line"></div>
+
+    <!-- You and siblings -->
+    <div class="family-level">
+      <div class="family-card main-person">
+        <span class="family-role">MYSELF</span>
+        <h3>Saikat Islam</h3>
+        <p>Born: 18 October 1998</p>
+      </div>
+
+      <div class="family-card">
+        <span class="family-role">SIBLINGS</span>
+        <h3>Brothers & Sisters</h3>
+        <p>My siblings</p>
+      </div>
+    </div>
+
+    <div class="tree-line"></div>
+
+    <!-- Marriage -->
+    <div class="family-level">
+      <div class="family-card">
+        <span class="family-role">SPOUSE</span>
+        <h3>My Wife</h3>
+        <p>Married: 20 September 2024</p>
+      </div>
+    </div>
+
+    <div class="tree-line"></div>
+
+    <!-- Next generation -->
+    <div class="family-level">
+      <div class="family-card">
+        <span class="family-role">NEXT GENERATION</span>
+        <h3>Children</h3>
+        <p>Family's next generation</p>
+      </div>
     </div>
 
   </div>
